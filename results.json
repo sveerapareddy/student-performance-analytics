@@ -1,0 +1,881 @@
+{
+  "studytime": [
+    {
+      "label": "<2 hours",
+      "n": 212,
+      "mean_grade": 10.84433962264151,
+      "positive": 50,
+      "rate": 0.2358490566037736
+    },
+    {
+      "label": "2–5 hours",
+      "n": 305,
+      "mean_grade": 12.091803278688525,
+      "positive": 41,
+      "rate": 0.13442622950819672
+    },
+    {
+      "label": "5–10 hours",
+      "n": 97,
+      "mean_grade": 13.22680412371134,
+      "positive": 7,
+      "rate": 0.07216494845360824
+    },
+    {
+      "label": ">10 hours",
+      "n": 35,
+      "mean_grade": 13.057142857142857,
+      "positive": 2,
+      "rate": 0.05714285714285714
+    }
+  ],
+  "absences": [
+    {
+      "label": "0",
+      "n": 244,
+      "mean_grade": 12.040983606557377,
+      "positive": 34,
+      "rate": 0.13934426229508196
+    },
+    {
+      "label": "1–5",
+      "n": 234,
+      "mean_grade": 12.055555555555555,
+      "positive": 32,
+      "rate": 0.13675213675213677
+    },
+    {
+      "label": "6–10",
+      "n": 122,
+      "mean_grade": 11.852459016393443,
+      "positive": 22,
+      "rate": 0.18032786885245902
+    },
+    {
+      "label": "11+",
+      "n": 49,
+      "mean_grade": 10.653061224489797,
+      "positive": 12,
+      "rate": 0.24489795918367346
+    }
+  ],
+  "schools": [
+    {
+      "label": "GP",
+      "n": 423,
+      "mean_grade": 12.576832151300236,
+      "positive": 32,
+      "rate": 0.07565011820330969
+    },
+    {
+      "label": "MS",
+      "n": 226,
+      "mean_grade": 10.650442477876107,
+      "positive": 68,
+      "rate": 0.3008849557522124
+    }
+  ],
+  "grades": [
+    {
+      "grade": 0,
+      "n": 15
+    },
+    {
+      "grade": 1,
+      "n": 1
+    },
+    {
+      "grade": 2,
+      "n": 0
+    },
+    {
+      "grade": 3,
+      "n": 0
+    },
+    {
+      "grade": 4,
+      "n": 0
+    },
+    {
+      "grade": 5,
+      "n": 1
+    },
+    {
+      "grade": 6,
+      "n": 3
+    },
+    {
+      "grade": 7,
+      "n": 10
+    },
+    {
+      "grade": 8,
+      "n": 35
+    },
+    {
+      "grade": 9,
+      "n": 35
+    },
+    {
+      "grade": 10,
+      "n": 97
+    },
+    {
+      "grade": 11,
+      "n": 104
+    },
+    {
+      "grade": 12,
+      "n": 72
+    },
+    {
+      "grade": 13,
+      "n": 82
+    },
+    {
+      "grade": 14,
+      "n": 63
+    },
+    {
+      "grade": 15,
+      "n": 49
+    },
+    {
+      "grade": 16,
+      "n": 36
+    },
+    {
+      "grade": 17,
+      "n": 29
+    },
+    {
+      "grade": 18,
+      "n": 15
+    },
+    {
+      "grade": 19,
+      "n": 2
+    },
+    {
+      "grade": 20,
+      "n": 0
+    }
+  ],
+  "n": 649,
+  "positive": 100,
+  "cutoff": 10,
+  "mean_grade": 11.906009244992296,
+  "median_grade": 12.0,
+  "mean_absences": 3.6594761171032357,
+  "zero_grades": 15,
+  "duplicates": 97,
+  "train_n": 519,
+  "test_n": 130,
+  "train_positive": 80,
+  "test_positive": 20,
+  "selected": "Logistic regression",
+  "models": [
+    {
+      "name": "Majority baseline",
+      "cv_f1": 0.0,
+      "cv_sd": 0.0,
+      "cv_precision": 0.0,
+      "cv_recall": 0.0,
+      "fold_f1": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "threshold": 0.5,
+      "tn": 110,
+      "fp": 0,
+      "fn": 20,
+      "tp": 0,
+      "flagged": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "accuracy": 0.8461538461538461,
+      "recall_low": 0.0,
+      "recall_high": 0.16112515805281935,
+      "auc": 0.5,
+      "average_precision": 0.15384615384615385,
+      "audit": [
+        {
+          "threshold": 0.5,
+          "tn": 77,
+          "fp": 0,
+          "fn": 7,
+          "tp": 0,
+          "flagged": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "accuracy": 0.9166666666666666,
+          "school": "GP",
+          "n": 84,
+          "positive": 7,
+          "fpr": 0.0,
+          "recall_low": 0.0,
+          "recall_high": 0.35433043506668743
+        },
+        {
+          "threshold": 0.5,
+          "tn": 33,
+          "fp": 0,
+          "fn": 13,
+          "tp": 0,
+          "flagged": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "accuracy": 0.717391304347826,
+          "school": "MS",
+          "n": 46,
+          "positive": 13,
+          "fpr": 0.0,
+          "recall_low": 0.0,
+          "recall_high": 0.22809537235419838
+        }
+      ],
+      "importance": [],
+      "thresholds": [
+        {
+          "threshold": 0.3,
+          "tn": 110,
+          "fp": 0,
+          "fn": 20,
+          "tp": 0,
+          "flagged": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "accuracy": 0.8461538461538461
+        },
+        {
+          "threshold": 0.4,
+          "tn": 110,
+          "fp": 0,
+          "fn": 20,
+          "tp": 0,
+          "flagged": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "accuracy": 0.8461538461538461
+        },
+        {
+          "threshold": 0.5,
+          "tn": 110,
+          "fp": 0,
+          "fn": 20,
+          "tp": 0,
+          "flagged": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "accuracy": 0.8461538461538461
+        },
+        {
+          "threshold": 0.6,
+          "tn": 110,
+          "fp": 0,
+          "fn": 20,
+          "tp": 0,
+          "flagged": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "accuracy": 0.8461538461538461
+        },
+        {
+          "threshold": 0.7,
+          "tn": 110,
+          "fp": 0,
+          "fn": 20,
+          "tp": 0,
+          "flagged": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "accuracy": 0.8461538461538461
+        }
+      ]
+    },
+    {
+      "name": "Logistic regression",
+      "cv_f1": 0.5382328056012267,
+      "cv_sd": 0.08329225914681258,
+      "cv_precision": 0.4622693096377307,
+      "cv_recall": 0.65,
+      "fold_f1": [
+        0.47368421052631576,
+        0.6486486486486487,
+        0.45454545454545453,
+        0.6,
+        0.5142857142857142
+      ],
+      "threshold": 0.5,
+      "tn": 94,
+      "fp": 16,
+      "fn": 11,
+      "tp": 9,
+      "flagged": 25,
+      "precision": 0.36,
+      "recall": 0.45,
+      "f1": 0.4,
+      "accuracy": 0.7923076923076923,
+      "recall_low": 0.25819785825562425,
+      "recall_high": 0.6579146575496577,
+      "auc": 0.7320454545454547,
+      "average_precision": 0.35688470203459116,
+      "audit": [
+        {
+          "threshold": 0.5,
+          "tn": 70,
+          "fp": 7,
+          "fn": 2,
+          "tp": 5,
+          "flagged": 12,
+          "precision": 0.4166666666666667,
+          "recall": 0.7142857142857143,
+          "f1": 0.5263157894736842,
+          "accuracy": 0.8928571428571429,
+          "school": "GP",
+          "n": 84,
+          "positive": 7,
+          "fpr": 0.09090909090909091,
+          "recall_low": 0.3589344518326193,
+          "recall_high": 0.9177810759959432
+        },
+        {
+          "threshold": 0.5,
+          "tn": 24,
+          "fp": 9,
+          "fn": 9,
+          "tp": 4,
+          "flagged": 13,
+          "precision": 0.3076923076923077,
+          "recall": 0.3076923076923077,
+          "f1": 0.3076923076923077,
+          "accuracy": 0.6086956521739131,
+          "school": "MS",
+          "n": 46,
+          "positive": 13,
+          "fpr": 0.2727272727272727,
+          "recall_low": 0.12680703655710512,
+          "recall_high": 0.5763065681945096
+        }
+      ],
+      "importance": [
+        {
+          "feature": "failures",
+          "label": "Any prior failure",
+          "mean": 0.13015301226293033,
+          "sd": 0.04621954927877879
+        },
+        {
+          "feature": "higher",
+          "label": "Higher education plans",
+          "mean": 0.07651558802317324,
+          "sd": 0.028152138944955298
+        },
+        {
+          "feature": "internet",
+          "label": "Internet at home",
+          "mean": 0.02593215732381409,
+          "sd": 0.012909748858668664
+        },
+        {
+          "feature": "traveltime",
+          "label": "Travel time",
+          "mean": -0.0016656971162295308,
+          "sd": 0.003369822645889454
+        },
+        {
+          "feature": "activities",
+          "label": "Extracurricular activities",
+          "mean": -0.010019519011858736,
+          "sd": 0.013899468794718657
+        },
+        {
+          "feature": "studytime",
+          "label": "Weekly study time",
+          "mean": -0.04216871025598782,
+          "sd": 0.039333206035416284
+        }
+      ],
+      "thresholds": [
+        {
+          "threshold": 0.3,
+          "tn": 62,
+          "fp": 48,
+          "fn": 4,
+          "tp": 16,
+          "flagged": 64,
+          "precision": 0.25,
+          "recall": 0.8,
+          "f1": 0.38095238095238093,
+          "accuracy": 0.6
+        },
+        {
+          "threshold": 0.4,
+          "tn": 79,
+          "fp": 31,
+          "fn": 9,
+          "tp": 11,
+          "flagged": 42,
+          "precision": 0.2619047619047619,
+          "recall": 0.55,
+          "f1": 0.3548387096774194,
+          "accuracy": 0.6923076923076923
+        },
+        {
+          "threshold": 0.5,
+          "tn": 94,
+          "fp": 16,
+          "fn": 11,
+          "tp": 9,
+          "flagged": 25,
+          "precision": 0.36,
+          "recall": 0.45,
+          "f1": 0.4,
+          "accuracy": 0.7923076923076923
+        },
+        {
+          "threshold": 0.6,
+          "tn": 98,
+          "fp": 12,
+          "fn": 12,
+          "tp": 8,
+          "flagged": 20,
+          "precision": 0.4,
+          "recall": 0.4,
+          "f1": 0.4,
+          "accuracy": 0.8153846153846154
+        },
+        {
+          "threshold": 0.7,
+          "tn": 100,
+          "fp": 10,
+          "fn": 13,
+          "tp": 7,
+          "flagged": 17,
+          "precision": 0.4117647058823529,
+          "recall": 0.35,
+          "f1": 0.3783783783783784,
+          "accuracy": 0.823076923076923
+        }
+      ]
+    },
+    {
+      "name": "Decision tree",
+      "cv_f1": 0.4874378253325622,
+      "cv_sd": 0.15217983301557828,
+      "cv_precision": 0.43118993135011446,
+      "cv_recall": 0.5625,
+      "fold_f1": [
+        0.5,
+        0.5789473684210527,
+        0.22857142857142856,
+        0.6153846153846154,
+        0.5142857142857142
+      ],
+      "threshold": 0.5,
+      "tn": 97,
+      "fp": 13,
+      "fn": 9,
+      "tp": 11,
+      "flagged": 24,
+      "precision": 0.4583333333333333,
+      "recall": 0.55,
+      "f1": 0.5,
+      "accuracy": 0.8307692307692308,
+      "recall_low": 0.3420853424503424,
+      "recall_high": 0.7418021417443758,
+      "auc": 0.776818181818182,
+      "average_precision": 0.3689035087719298,
+      "audit": [
+        {
+          "threshold": 0.5,
+          "tn": 71,
+          "fp": 6,
+          "fn": 2,
+          "tp": 5,
+          "flagged": 11,
+          "precision": 0.45454545454545453,
+          "recall": 0.7142857142857143,
+          "f1": 0.5555555555555556,
+          "accuracy": 0.9047619047619048,
+          "school": "GP",
+          "n": 84,
+          "positive": 7,
+          "fpr": 0.07792207792207792,
+          "recall_low": 0.3589344518326193,
+          "recall_high": 0.9177810759959432
+        },
+        {
+          "threshold": 0.5,
+          "tn": 26,
+          "fp": 7,
+          "fn": 7,
+          "tp": 6,
+          "flagged": 13,
+          "precision": 0.46153846153846156,
+          "recall": 0.46153846153846156,
+          "f1": 0.46153846153846156,
+          "accuracy": 0.6956521739130435,
+          "school": "MS",
+          "n": 46,
+          "positive": 13,
+          "fpr": 0.21212121212121213,
+          "recall_low": 0.23206067809538303,
+          "recall_high": 0.70856204285494
+        }
+      ],
+      "importance": [
+        {
+          "feature": "higher",
+          "label": "Higher education plans",
+          "mean": 0.10442600990630005,
+          "sd": 0.020992295988697052
+        },
+        {
+          "feature": "failures",
+          "label": "Any prior failure",
+          "mean": 0.09321153868659585,
+          "sd": 0.04795696875527764
+        },
+        {
+          "feature": "studytime",
+          "label": "Weekly study time",
+          "mean": 0.0002790629706946518,
+          "sd": 0.03525561169010316
+        },
+        {
+          "feature": "traveltime",
+          "label": "Travel time",
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        {
+          "feature": "activities",
+          "label": "Extracurricular activities",
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        {
+          "feature": "internet",
+          "label": "Internet at home",
+          "mean": -0.0004959526090524858,
+          "sd": 0.016097411550857824
+        }
+      ],
+      "thresholds": [
+        {
+          "threshold": 0.3,
+          "tn": 30,
+          "fp": 80,
+          "fn": 0,
+          "tp": 20,
+          "flagged": 100,
+          "precision": 0.2,
+          "recall": 1.0,
+          "f1": 0.3333333333333333,
+          "accuracy": 0.38461538461538464
+        },
+        {
+          "threshold": 0.4,
+          "tn": 97,
+          "fp": 13,
+          "fn": 9,
+          "tp": 11,
+          "flagged": 24,
+          "precision": 0.4583333333333333,
+          "recall": 0.55,
+          "f1": 0.5,
+          "accuracy": 0.8307692307692308
+        },
+        {
+          "threshold": 0.5,
+          "tn": 97,
+          "fp": 13,
+          "fn": 9,
+          "tp": 11,
+          "flagged": 24,
+          "precision": 0.4583333333333333,
+          "recall": 0.55,
+          "f1": 0.5,
+          "accuracy": 0.8307692307692308
+        },
+        {
+          "threshold": 0.6,
+          "tn": 97,
+          "fp": 13,
+          "fn": 9,
+          "tp": 11,
+          "flagged": 24,
+          "precision": 0.4583333333333333,
+          "recall": 0.55,
+          "f1": 0.5,
+          "accuracy": 0.8307692307692308
+        },
+        {
+          "threshold": 0.7,
+          "tn": 97,
+          "fp": 13,
+          "fn": 9,
+          "tp": 11,
+          "flagged": 24,
+          "precision": 0.4583333333333333,
+          "recall": 0.55,
+          "f1": 0.5,
+          "accuracy": 0.8307692307692308
+        }
+      ]
+    },
+    {
+      "name": "Random forest",
+      "cv_f1": 0.4924657061242427,
+      "cv_sd": 0.06700203570412723,
+      "cv_precision": 0.42004087140929247,
+      "cv_recall": 0.6,
+      "fold_f1": [
+        0.4864864864864865,
+        0.47619047619047616,
+        0.4,
+        0.5853658536585366,
+        0.5142857142857142
+      ],
+      "threshold": 0.5,
+      "tn": 98,
+      "fp": 12,
+      "fn": 11,
+      "tp": 9,
+      "flagged": 21,
+      "precision": 0.42857142857142855,
+      "recall": 0.45,
+      "f1": 0.43902439024390244,
+      "accuracy": 0.823076923076923,
+      "recall_low": 0.25819785825562425,
+      "recall_high": 0.6579146575496577,
+      "auc": 0.7365909090909091,
+      "average_precision": 0.3772887346512988,
+      "audit": [
+        {
+          "threshold": 0.5,
+          "tn": 72,
+          "fp": 5,
+          "fn": 2,
+          "tp": 5,
+          "flagged": 10,
+          "precision": 0.5,
+          "recall": 0.7142857142857143,
+          "f1": 0.5882352941176471,
+          "accuracy": 0.9166666666666666,
+          "school": "GP",
+          "n": 84,
+          "positive": 7,
+          "fpr": 0.06493506493506493,
+          "recall_low": 0.3589344518326193,
+          "recall_high": 0.9177810759959432
+        },
+        {
+          "threshold": 0.5,
+          "tn": 26,
+          "fp": 7,
+          "fn": 9,
+          "tp": 4,
+          "flagged": 11,
+          "precision": 0.36363636363636365,
+          "recall": 0.3076923076923077,
+          "f1": 0.3333333333333333,
+          "accuracy": 0.6521739130434783,
+          "school": "MS",
+          "n": 46,
+          "positive": 13,
+          "fpr": 0.21212121212121213,
+          "recall_low": 0.12680703655710512,
+          "recall_high": 0.5763065681945096
+        }
+      ],
+      "importance": [
+        {
+          "feature": "failures",
+          "label": "Any prior failure",
+          "mean": 0.12162593821057952,
+          "sd": 0.04822496801674982
+        },
+        {
+          "feature": "higher",
+          "label": "Higher education plans",
+          "mean": 0.09535729464525025,
+          "sd": 0.02770700008801536
+        },
+        {
+          "feature": "studytime",
+          "label": "Weekly study time",
+          "mean": 0.02523315906786929,
+          "sd": 0.04361254450568534
+        },
+        {
+          "feature": "internet",
+          "label": "Internet at home",
+          "mean": 0.012672205815310835,
+          "sd": 0.02351291524103392
+        },
+        {
+          "feature": "traveltime",
+          "label": "Travel time",
+          "mean": 0.009379803703487585,
+          "sd": 0.023212083583298612
+        },
+        {
+          "feature": "activities",
+          "label": "Extracurricular activities",
+          "mean": -0.001758968777994485,
+          "sd": 0.01823330471776841
+        }
+      ],
+      "thresholds": [
+        {
+          "threshold": 0.3,
+          "tn": 70,
+          "fp": 40,
+          "fn": 5,
+          "tp": 15,
+          "flagged": 55,
+          "precision": 0.2727272727272727,
+          "recall": 0.75,
+          "f1": 0.4,
+          "accuracy": 0.6538461538461539
+        },
+        {
+          "threshold": 0.4,
+          "tn": 76,
+          "fp": 34,
+          "fn": 6,
+          "tp": 14,
+          "flagged": 48,
+          "precision": 0.2916666666666667,
+          "recall": 0.7,
+          "f1": 0.4117647058823529,
+          "accuracy": 0.6923076923076923
+        },
+        {
+          "threshold": 0.5,
+          "tn": 98,
+          "fp": 12,
+          "fn": 11,
+          "tp": 9,
+          "flagged": 21,
+          "precision": 0.42857142857142855,
+          "recall": 0.45,
+          "f1": 0.43902439024390244,
+          "accuracy": 0.823076923076923
+        },
+        {
+          "threshold": 0.6,
+          "tn": 98,
+          "fp": 12,
+          "fn": 12,
+          "tp": 8,
+          "flagged": 20,
+          "precision": 0.4,
+          "recall": 0.4,
+          "f1": 0.4,
+          "accuracy": 0.8153846153846154
+        },
+        {
+          "threshold": 0.7,
+          "tn": 101,
+          "fp": 9,
+          "fn": 17,
+          "tp": 3,
+          "flagged": 12,
+          "precision": 0.25,
+          "recall": 0.15,
+          "f1": 0.1875,
+          "accuracy": 0.8
+        }
+      ]
+    }
+  ],
+  "threshold": 0.5,
+  "synthetic_example": {
+    "inputs": {
+      "studytime": 2,
+      "failures": 0,
+      "traveltime": 1,
+      "higher": 1,
+      "internet": 1,
+      "activities": 0
+    },
+    "intercept": -0.4273850425600262,
+    "contributions": {
+      "studytime": -0.05591750187632451,
+      "failures": -0.33588308226125485,
+      "traveltime": -0.022538702519569725,
+      "higher": -0.12261810729989911,
+      "internet": -0.06575137086201449,
+      "activities": 0.12316356174048962
+    },
+    "logit": -0.9069302456385993,
+    "score": 0.2876284144463439,
+    "synthetic": true
+  },
+  "logistic_coefficients": [
+    {
+      "feature": "studytime",
+      "label": "Weekly study time",
+      "coefficient": -0.5017857760965049
+    },
+    {
+      "feature": "failures",
+      "label": "Any prior failure",
+      "coefficient": 0.7643514879026423
+    },
+    {
+      "feature": "traveltime",
+      "label": "Travel time",
+      "coefficient": 0.02957526678129259
+    },
+    {
+      "feature": "higher",
+      "label": "Higher education plans",
+      "coefficient": -0.3525746554709531
+    },
+    {
+      "feature": "internet",
+      "label": "Internet at home",
+      "coefficient": -0.11924870263005821
+    },
+    {
+      "feature": "activities",
+      "label": "Extracurricular activities",
+      "coefficient": -0.1262882070266028
+    }
+  ],
+  "correlations": [
+    {
+      "variable": "studytime",
+      "rho": 0.2747118483356099,
+      "p": 1.0606240382701246e-12,
+      "low": 0.19992107099217374,
+      "high": 0.3456021255327969,
+      "rho_without_zeros": 0.26363502716027415
+    },
+    {
+      "variable": "absences",
+      "rho": -0.15851002809372583,
+      "p": 4.991938518202622e-05,
+      "low": -0.23689827976156336,
+      "high": -0.08129703239581518,
+      "rho_without_zeros": -0.2140859629084021
+    }
+  ],
+  "seed": 42,
+  "sha256": "1e4fea6efb7589b589c36b6cdfcf9a25f8d1da64a2ae8a16815b04759904da8a"
+}
