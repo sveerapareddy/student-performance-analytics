@@ -1,0 +1,40 @@
+name: Build offline Mac packages
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - requirements.txt
+      - .github/workflows/packages.yml
+
+permissions:
+  contents: read
+
+jobs:
+  packages:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Download Apple silicon wheels and check offline resolution
+        run: |
+          target=(--only-binary=:all: --platform macosx_15_0_arm64 --python-version 3.12 --implementation cp --abi cp312)
+          python -m pip download "${target[@]}" --dest outputs/wheels -r requirements.txt
+          python -m pip install "${target[@]}" --dry-run --ignore-installed --no-index \
+            --find-links=outputs/wheels -r requirements.txt
+          cd outputs/wheels
+          sha256sum *.whl > SHA256SUMS
+      - name: Save the offline packages and their checksums
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: research-mac
+          path: outputs/wheels/
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 1
