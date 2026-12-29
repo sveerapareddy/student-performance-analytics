@@ -91,7 +91,7 @@ Moving from 0.50 to 0.30 would mean 39 more reviews for seven additional below-c
 
 ## 5. Explanations and school audit
 
-For each fitted model, shuffling one held-out feature 20 times measures how much average precision changes. For logistic regression, shuffling the prior-failure indicator reduced average precision by 0.130 on average, followed by higher education plans at 0.077. The reported standard deviations describe shuffle variation only.
+For each of the three trained classifiers, shuffling one held-out feature 20 times measures how much average precision changes. For logistic regression, shuffling the prior-failure indicator reduced average precision by 0.130 on average, followed by higher education plans at 0.077. The reported standard deviations describe shuffle variation only.
 
 Study time illustrates the distinction between association and prediction. Its positive rank correlation with grades describes the full cohort. In the selected model, shuffling study time actually improved average precision by 0.042 on average on this small holdout. Correlated inputs, chance and poor generalization can all contribute. A negative permutation value offers no reason to discourage studying.
 
