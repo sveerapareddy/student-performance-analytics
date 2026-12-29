@@ -1,0 +1,17 @@
+.venv/
+.env
+.env.*
+.streamlit/secrets.toml
+*.pem
+*.key
+*.sqlite*
+*.db*
+*.onnx
+*.model
+*.zip
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+outputs/
+private/
